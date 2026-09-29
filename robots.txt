@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://a.cenxijob.cn/sitemap.xml
